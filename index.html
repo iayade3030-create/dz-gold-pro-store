@@ -6,6 +6,18 @@
     <meta name="theme-color" content="#090909" />
     <meta name="description" content="DZ GOLD PRO — وجهتك الرقمية لشحن الألعاب والبطاقات والخدمات الرقمية في الجزائر." />
     <title>DZ GOLD PRO | وجهتك الرقمية</title>
+    <style>
+      html,body{margin:0;min-height:100%;background:#090909;color:#f5f1e8;font-family:Arial,sans-serif}
+      #boot{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box}
+      #boot .card{max-width:520px;border:1px solid #8c6c2d;border-radius:18px;padding:34px;background:#14120d}
+      #boot strong{font-size:28px;letter-spacing:1px}#boot strong span{color:#e0bb64}
+      #boot p{color:#b8ad98;line-height:1.9;font-size:14px}
+      #boot .dot{width:8px;height:8px;background:#e0bb64;border-radius:50%;display:inline-block;margin:0 5px;animation:pulse 1s infinite}
+      @keyframes pulse{50%{opacity:.25}}
+    </style>
   </head>
-  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+  <body>
+    <div id="root"><div id="boot"><div class="card"><strong>DZ <span>GOLD</span> PRO</strong><p>جارٍ تحميل المتجر <i class="dot"></i><i class="dot"></i><i class="dot"></i></p></div></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
