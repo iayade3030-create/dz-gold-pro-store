@@ -94,3 +94,73 @@ body{background:radial-gradient(ellipse at 50% -18%,#292111 0%,#111214 38%,#090a
  .product-art{height:100px}
  .product-art span{font-size:39px}
 }
+
+
+/* Light Shop2Game-inspired palette: clean white, charcoal text, orange accent */
+:root{--gold:#f47721;--gold-bright:#ff9a4d;--bg:#f4f5f7;--panel:#ffffff;--line:#e5e7eb;--muted:#737b86}
+body{background:#f4f5f7;color:#20242a}
+.topbar{background:rgba(255,255,255,.96);border-bottom:1px solid #e7e9ed;box-shadow:0 2px 12px #17203308}
+.brand{color:#20242a}.brand-mark{border-color:#f47721;color:#f47721}
+.brand i,.footer-brand i{color:#f47721}
+.nav button,.login-link{color:#454b54}
+.cart-button,.secondary{background:#fff4eb;color:#e96612;border-color:#ffd0ae}
+.cart-button b{background:#f47721;color:#fff}
+.icon-btn{background:#f0f1f3;color:#343a40}
+.hero{background:linear-gradient(110deg,#fff 0%,#fff7f1 62%,#ffeadb 100%);border:1px solid #f4d2bd;box-shadow:0 12px 34px #3038460c}
+.hero-copy p{color:#626b76}
+.hero-copy h1 em,h2 em{color:#f47721}
+.eyebrow{color:#e96612}.gold-dot{background:#f47721}
+.primary{background:#f47721;color:#fff;box-shadow:0 6px 18px #f477212b}
+.primary:hover{filter:brightness(1.05)}
+.trust{color:#5e6671}.trust svg{color:#f47721}
+.hero-art-glow{background:#f4772124}
+.hero-orbit-label{color:#a66b43}.hero-orbit-label b{color:#f47721}
+.purchase-steps{background:#fff;border-color:#e7e9ed;box-shadow:0 4px 16px #30384608}
+.purchase-steps div{color:#4d5661}
+.purchase-steps b{background:#fff1e7;border-color:#ffc49d;color:#e96612}
+.purchase-steps i{color:#f47721}
+.section-subtitle{color:#737b86}
+.chip{background:#fff;border-color:#e1e4e8;color:#505863}
+.chip.active{background:#fff0e6;color:#df6415;border-color:#f4a16d;box-shadow:0 0 0 2px #f4772110}
+.search{background:#fff;border-color:#e1e4e8;color:#737b86}
+.search input{color:#20242a}
+.product{background:#fff;border-color:#e5e7eb;box-shadow:0 4px 16px #1c273508}
+.product:hover{border-color:#f3a06d;box-shadow:0 12px 26px #1c273510}
+.product-art{background:linear-gradient(145deg,#fff3e9,#ffe2cf);border-bottom-color:#f3e0d4}
+.product-art small{background:#fff;color:#e96612;border-color:#ffd0ae}
+.product-tag{color:#df6415;background:#fff3e9;border-color:#ffd0ae}
+.product-info h3{color:#242a31}
+.product-info p{color:#737b86}
+.product-bottom strong{color:#e96612}
+.product-bottom button{background:#fff1e7;color:#e96612;border-color:#ffc49d}
+.empty{background:#fff;border-color:#d9dde3;color:#737b86}
+.panel{background:#fff;border-color:#e5e7eb;box-shadow:0 6px 22px #1c273508}
+.form label,.admin-card>label{color:#454b54}
+.form input,.form textarea,.form select,.admin-card input{background:#fff;color:#20242a;border-color:#d9dde3}
+.google{background:#fff;color:#343a40;border-color:#d9dde3}
+.switch{color:#737b86}.switch button,.text-btn{color:#e96612}
+.alert.success{background:#ecfdf3;color:#167647;border-color:#b9ebcd}
+.alert.error{background:#fff0f0;color:#b42318;border-color:#f3c4c4}
+.cart-row{border-bottom-color:#eceef1}.cart-row small,.order small{color:#737b86}
+.qty button{background:#fff4eb;border-color:#ffd0ae;color:#e96612}
+.cart-row>strong,.total-line strong{color:#e96612}
+.payment-box{background:#fff8f3;border-color:#f4c6a7}
+.payment-box span,.payment-box small{color:#737b86}
+.payment-box strong{color:#df6415}
+.fine-print{color:#7b685b}
+.admin-card{border-color:#e5e7eb}
+.order{background:#fafbfc;border-color:#e5e7eb}
+.order p{color:#737b86}
+.status{background:#fff3e8;color:#c45a13}
+.status.completed,.status.paid{background:#eaf8ef;color:#167647}
+.status.rejected,.status.cancelled{background:#fff0f0;color:#b42318}
+.approve{background:#e7f7ed;color:#167647}.reject{background:#fff0f0;color:#b42318}
+.setup{background:#fff;border-color:#f47721;color:#20242a}
+.setup code{color:#e96612}
+footer{border-top-color:#e5e7eb;color:#737b86;background:#fff}
+.footer-brand{color:#20242a}
+@media(max-width:760px){
+ .nav{background:#fff;border-color:#e5e7eb;box-shadow:0 8px 24px #17203312}
+ .hero{background:linear-gradient(120deg,#fff 0%,#fff5ee 100%)}
+ .hero-art{opacity:.18}
+}
