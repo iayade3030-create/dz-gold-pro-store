@@ -85,9 +85,9 @@ export default function App() {
     if(!cart.length){notify('السلة فارغة',true);return}
     setBusy(true);setError('')
     const items=cart.map(x=>({product_id:x.id,quantity:x.quantity}))
-    const {data,error:e}=await supabase.rpc('create_store_order',{p_customer_name:fullName.trim(),p_customer_phone:phone.trim(),p_items:items,p_game_player_id:playerId.trim()||null,p_notes:notes.trim()||null,p_payment_method:'baridimob'})
+    const {data,error:orderError}=await supabase.rpc('create_store_order',{p_customer_name:fullName.trim(),p_customer_phone:phone.trim(),p_items:items,p_game_player_id:playerId.trim()||null,p_notes:notes.trim()||null,p_payment_method:'baridimob'})
     setBusy(false)
-    if(e){notify(e.message,true);return}
+    if(orderError){notify(orderError.message,true);return}
     const orderId=typeof data==='string'?data:(data?.order_id||data?.id)
     if(!orderId){notify('تم استلام استجابة غير متوقعة من إنشاء الطلب. تواصل مع الدعم قبل إعادة المحاولة.',true);return}
     setSelectedOrder({id:orderId,order_number:data?.order_number,total_dzd:data?.total_dzd})
@@ -102,9 +102,9 @@ export default function App() {
     const path=session.user.id+'/'+selectedOrder.id+'/'+Date.now()+'.'+ext
     const {error:upErr}=await supabase.storage.from('payment-proofs').upload(path,proof,{contentType:proof.type,upsert:false})
     if(upErr){setBusy(false);notify(upErr.message,true);return}
-    const {error:e}=await supabase.rpc('submit_order_payment',{p_order_id:selectedOrder.id,p_payment_reference:reference.trim(),p_proof_path:path})
+    const {error:paymentError}=await supabase.rpc('submit_order_payment',{p_order_id:selectedOrder.id,p_payment_reference:reference.trim(),p_proof_path:path})
     setBusy(false)
-    if(e){notify(e.message,true);return}
+    if(paymentError){notify(paymentError.message,true);return}
     setReference('');setProof(null);setSelectedOrder(null);setView('myorders');notify('تم إرسال إثبات الدفع. طلبك الآن قيد المراجعة اليدوية.')
   }
   async function addProduct(e){
